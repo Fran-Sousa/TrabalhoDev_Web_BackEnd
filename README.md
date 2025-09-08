@@ -20,11 +20,11 @@ API para gerenciar o **cadastro de filmes em uma locadora**, permitindo registra
 
 ### Listar todos os filmes
 `GET /films`
-- **Lista dos dos filmes com mesmo nome:
+- Lista dos dos filmes com mesmo nome:
 
 ### Buscar um filme por ID
 `GET /films/{id}`
-- **Lista filme pelo Id
+- Lista filme pelo Id
 
 ### Cadastrar um novo filme
 `POST /films`  
