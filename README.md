@@ -13,10 +13,10 @@ API para gerenciar o **cadastro de filmes em uma locadora**, permitindo registra
     - **Senha:** 1234
 
 ## Rotas Disponíveis
- - 2 rotas GET
+ - 2 rotas GET com exemplos
  - 1 rotas POST com dois exemplos
- - 1 rota PUT
- - 1 rota Delete
+ - 1 rota PUT com exemplos
+ - 1 rota Delete com exemplos
 
 ### Listar todos os filmes
 `GET /films`
