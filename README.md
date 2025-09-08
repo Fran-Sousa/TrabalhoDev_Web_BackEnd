@@ -13,20 +13,18 @@ API para gerenciar o **cadastro de filmes em uma locadora**, permitindo registra
     - **Senha:** 1234
 
 ## Rotas Disponíveis
- 2 rotas GET
- 2 rotas POST
- 1 rota PUT
- 1 rota Delete
+ - 2 rotas GET
+ - 1 rotas POST com dois exemplos
+ - 1 rota PUT
+ - 1 rota Delete
 
 ### Listar todos os filmes
 `GET /films`
 - **Lista dos dos filmes com mesmo nome:
--** http://localhost:8080/films?nome=Cinderela
-
 
 ### Buscar um filme por ID
+`GET /films/{id}`
 - **Lista filme pelo Id
--** http://localhost:8080/films/d3331c5e-5e67-4135-918b-34618a50ff9f
 
 ### Cadastrar um novo filme
 `POST /films`  
@@ -50,6 +48,7 @@ Retorna os dados do filme cadastrado com o id gerado automaticamente.
 ```
 ### Atualizar um filme existente
 `PUT /films/{id}`
+
 Permite modificar informações como preço, categoria ou nome.
 
 ### Remover um filme pelo id
@@ -65,6 +64,6 @@ Resposta: 200 OK
 
 - 400 Bad Request → Dados inválidos (validação falhou).
 
-### Documentação completa está no link do Postman, logo abaixo:
+###  Documentação completa está no link do Postman, logo abaixo:
 
 https://documenter.getpostman.com/view/47021740/2sB3HkrgJA
